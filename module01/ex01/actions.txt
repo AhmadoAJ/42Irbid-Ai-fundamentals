@@ -1,0 +1,12 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Complete the matt brass 3D renders of the 3 lamps | Sofia Reyes | In 3 days |
+| Produce the 3 matt brass prototypes | Thomas Petit | In 9 days |
+| Confirm the final order quantity (1,500 or 1,800 units) with Helena | You (Project Manager) | Within 6 days |
+| Confirm the transport booking for the glass globes | Aiko Nguyen | Within 6 days |
+| Confirm whether Helena accepts a separate delivery of the additional 300 lamps after launch | You (Project Manager) | As soon as possible |
+| Update the AUBE packaging files with the new Bazar Betelgeuse logo | Sofia Reyes | Before printing |
+| Confirm packaging approval requirements and deadline with Helena | You (Project Manager) | Before printing |
+| Arrange a call with Helena Brandt | You (Project Manager) | Within the next few days |
+| Prepare the AUBE status update covering progress, risks and recommendations | You (Project Manager) | Before the management committee in 3 days, at 9:00 AM |
+| Receive the 1,500 glass globes from Santraginus Glass | Thomas Petit | In 3 weeks |
