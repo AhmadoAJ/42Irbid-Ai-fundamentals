@@ -1,5 +1,0 @@
-ITEM 1: Cozy Comfort Armchair - Description: A comfortable armchair in good condition, perfect for relaxing, reading, or watching movies. - Price: 80 JOD
-
-ITEM 2: Bright Desk Lamp - Description: An adjustable LED desk lamp with three brightness levels. Works perfectly and is ideal for studying or working. - Price: 30 JOD
-
-ITEM 3: Mini Bookshelf - Description: A sturdy wooden bookshelf with five shelves, perfect for organizing books, games, and decorations. - Price: 60 JOD
